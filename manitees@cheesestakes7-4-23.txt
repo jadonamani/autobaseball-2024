@@ -1,0 +1,661 @@
+manitees : 0 cheesestakes : 1
+
+bottom of the fifth
+
+Claudia  0 - 2
+not strike out
+minor
+outfield
+Right Field
+Not Caught
+double?
+Safe!
+outs: 0
+ 
+-1
+1
+-1
+Roberto  0 - 2
+not strike out
+major
+Left Field
+Not Caught
+Homerun
+outs: 0
+ 
+
+-1
+-1
+-1
+Clark  1 - 2
+not strike out
+minor
+infield
+2nd Base
+Safe!
+outs: 0
+ 
+1
+-1
+-1
+Ella  1 - 2
+not strike out
+major
+Left Field
+Not Caught
+unconfirmed HR, Double?
+Safe!
+outs: 0
+ 
+-1
+1
+1
+Lew  2 - 2
+not strike out
+minor
+outfield
+Left Field
+Not Caught
+triple?
+Safe!
+outs: 0
+ 
+-1
+-1
+1
+Celeste  2 - 2
+not strike out
+minor
+infield
+2nd Base
+Safe!
+outs: 0
+ 
+1
+-1
+-1
+Joan  0 - 2
+not strike out
+major
+Left Field
+Not Caught
+single?
+Safe!
+outs: 0
+ 
+1
+1
+-1
+Norwood  0 - 2
+strike out
+outs: 1
+ 
+1
+1
+-1
+Aline  0 - 2
+strike out
+outs: 2
+ 
+1
+1
+-1
+Claudia  1 - 3
+not strike out
+minor
+infield
+Short Stop
+Safe!
+outs: 2
+ 
+1
+1
+1
+Roberto  1 - 3
+not strike out
+minor
+infield
+3rd Base
+Safe!
+outs: 2
+ 
+1
+1
+1
+Clark  2 - 3
+Strike out
+outs: 3
+ 
+1
+1
+1
+manitees : 0 cheesestakes : 7
+
+top of the sixth
+
+Home pitcher's accuracy?75
+Home pitcher's stuff30
+Home pitcher position?7
+Bernardetta  0 - 1
+not strike out
+major
+Left Field
+Not Caught
+double?
+Safe!
+outs: 0
+ 
+-1
+1
+-1
+Eliakim  0 - 1
+not strike out
+major
+Left Field
+Not Caught
+triple?
+Safe!
+outs: 0
+ 
+-1
+-1
+1
+Sarrha  1 - 2
+not strike out
+minor
+infield
+3rd Base
+Safe!
+outs: 0
+ 
+1
+-1
+-1
+Mineo  0 - 2
+not strike out
+major
+Center Field
+Not Caught
+Homerun
+outs: 0
+ 
+-1
+-1
+-1
+Amia  0 - 2
+not strike out
+major
+Right Field
+Not Caught
+double?
+Safe!
+outs: 0
+ 
+-1
+1
+-1
+ 
+Atempting Steal!!!
+Safe!
+
+-1
+-1
+1
+T'Pol  0 - 2
+Strike out
+outs: 1
+ 
+-1
+-1
+1
+Ellen  0 - 2
+not strike out
+major
+Left Field
+Caught
+outs: 2
+ 
+-1
+-1
+-1
+Leroy  1 - 2
+not strike out
+minor
+infield
+Short Stop
+Out!
+outs: 3
+ 
+-1
+-1
+-1
+manitees : 5 cheesestakes : 7
+
+bottom of the sixth
+
+Away pitcher's accuracy?90
+Away pitcher's stuff27
+Away pitcher position?9
+Ella  2 - 3
+not strike out
+minor
+infield
+
+1
+-1
+-1
+ 
+Atempting Steal!!!
+Safe!
+
+-1
+1
+-1
+Lew  3 - 3
+strike out
+outs: 1
+ 
+-1
+1
+-1
+Celeste  3 - 3
+not strike out
+major
+Left Field
+Caught
+outs: 2
+ 
+-1
+1
+-1
+Joan  1 - 3
+not strike out
+major
+Center Field
+Not Caught
+double?
+Safe!
+outs: 2
+ 
+-1
+1
+-1
+Norwood  0 - 3
+strike out
+outs: 3
+ 
+-1
+1
+-1
+manitees : 5 cheesestakes : 8
+
+top of the seventh
+
+Saul  0 - 2
+strike out
+outs: 1
+
+ 
+-1
+-1
+-1
+Bernardetta  1 - 2
+not strike out
+major
+Center Field
+Not Caught
+unconfirmed HR, Double?
+Safe!
+outs: 1
+ 
+-1
+1
+-1
+ 
+Atempting Steal!!!
+Safe!
+
+-1
+-1
+1
+Eliakim  1 - 2
+walk
+outs: 1
+ 
+1
+-1
+1
+Sarrha  2 - 3
+not strike out
+minor
+infield
+Short Stop
+Safe!
+outs: 1
+ 
+1
+1
+-1
+Mineo  1 - 3
+not strike out
+major
+Right Field
+Not Caught
+single?
+Safe!
+outs: 1
+ 
+1
+1
+1
+Amia  1 - 3
+not strike out
+major
+Right Field
+Caught
+outs: 2
+ 
+1
+1
+1
+T'Pol  0 - 3
+not strike out
+minor
+infield
+2nd Base
+Safe!
+outs: 2
+ 
+1
+1
+1
+Ellen  0 - 3
+not strike out
+major
+Right Field
+Not Caught
+Homerun
+outs: 2
+ 
+-1
+-1
+-1
+Leroy  1 - 3
+not strike out
+minor
+outfield
+Right Field
+Caught
+outs: 3
+ 
+-1
+-1
+-1
+manitees : 11 cheesestakes : 8
+
+bottom of the seventh
+
+Aline  0 - 3
+strike out
+outs: 1
+ 
+-1
+-1
+-1
+Claudia  2 - 4
+not strike out
+minor
+outfield
+Center Field
+Caught
+outs: 2
+ 
+-1
+-1
+-1
+Roberto  2 - 4
+not strike out
+minor
+infield
+3rd Base
+Safe!
+outs: 2
+ 
+1
+-1
+-1
+Clark  2 - 4
+walk
+outs: 2
+ 
+1
+1
+-1
+Ella  3 - 4
+not strike out
+major
+Center Field
+Caught
+outs: 3
+ 
+1
+1
+-1
+manitees : 11 cheesestakes : 8
+
+top of the eighth
+
+Home pitcher's accuracy?97
+Home pitcher's stuff20
+Home pitcher position?6
+Saul  0 - 3
+strike out
+outs: 1
+ 
+-1
+-1
+-1
+Bernardetta  2 - 3
+strike out
+outs: 2
+ 
+
+-1
+-1
+-1
+Eliakim  1 - 2
+strike out
+outs: 3
+ 
+-1
+-1
+-1
+manitees : 11 cheesestakes : 8
+
+bottom of the eighth
+
+Away pitcher's accuracy?68
+Away pitcher's stuff43
+Away pitcher position?10
+Lew  3 - 4
+not strike out
+minor
+outfield
+Left Field
+Caught
+outs: 1
+ 
+-1
+-1
+-1
+Celeste  3 - 4
+not strike out
+minor
+infield
+Short Stop
+Out!
+outs: 2
+ 
+-1
+-1
+-1
+Joan  2 - 4
+not strike out
+major
+Right Field
+Caught
+outs: 3
+ 
+-1
+-1
+-1
+manitees : 11 cheesestakes : 8
+
+top of the ninth
+
+Sarrha  3 - 4
+not strike out
+major
+Left Field
+Caught
+outs: 1
+ 
+-1
+-1
+-1
+Mineo  2 - 4
+not strike out
+major
+Left Field
+Not Caught
+triple?
+Safe!
+outs: 1
+ 
+-1
+-1
+1
+Amia  1 - 4
+strike out
+outs: 2
+ 
+-1
+-1
+1
+T'Pol  1 - 4
+strike out
+outs: 3
+ 
+-1
+-1
+1
+manitees : 11 cheesestakes : 8
+
+bottom of the ninth
+
+Norwood  0 - 4
+strike out
+outs: 1
+ 
+-1
+-1
+-1
+Aline  0 - 4
+not strike out
+major
+Right Field
+Not Caught
+unconfirmed HR, Double?
+Out!
+outs: 2
+ 
+-1
+-1
+-1
+Claudia  2 - 5
+not strike out
+minor
+outfield
+Center Field
+Caught
+outs: 3
+ 
+-1
+-1
+-1
+manitees : 11 cheesestakes : 8
+
+manitees : 11 cheesestakes : 8
+Boxscore?
+ 
+Home team:
+╒═════════╤════════╤══════════╤═══════╤═════════╤═══════╤═══════╤═══════╕
+│ Name    │   Hits │   Atbats │   HRs │   Walks │   1bs │   2bs │   3bs │
+╞═════════╪════════╪══════════╪═══════╪═════════╪═══════╪═══════╪═══════╡
+│ Claudia │      2 │        6 │     0 │       0 │     1 │     1 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Roberto │      3 │        5 │     1 │       0 │     2 │     0 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Clark   │      2 │        4 │     0 │       1 │     1 │     1 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Ella    │      3 │        5 │     0 │       0 │     2 │     1 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Lew     │      3 │        5 │     0 │       0 │     2 │     0 │     1 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Celeste │      3 │        5 │     0 │       0 │     3 │     0 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼───────┼───────┼───────┤
+│ Joan    │      2 │        5 │     0 │       0 │     1 │     1 │     0 │
+├─────────┼────────┼──────────┼───────┼─────────┼──────
+├─────────┼────────┼──────────┼───────┼─────────┼──────
+│ Norwood │      0 │        5 │     0 │       0 │     0
+├─────────┼────────┼──────────┼───────┼─────────┼──────
+│ Aline   │      0 │        5 │     0 │       0 │     0
+╘═════════╧════════╧══════════╧═══════╧═════════╧══════
+ 
+ 
+Home team:
+╒══════════════╤═══════════╤════════╤══════╤════════╤══
+│ Name         │   innings │   runs │   Ks │   hits │  
+╞══════════════╪═══════════╪════════╪══════╪════════╪══
+│ Home Starter │         5 │      0 │    4 │      2 │  
+├──────────────┼───────────┼────────┼──────┼────────┼──
+│ Relief       │         2 │     11 │    2 │     10 │  
+├──────────────┼───────────┼────────┼──────┼────────┼──
+│ Relief 2     │         2 │      0 │    5 │      1 │  
+╘══════════════╧═══════════╧════════╧══════╧════════╧══
+ 
+ 
+Away team:
+╒═════════════╤════════╤══════════╤═══════╤═════════╤══
+│ Name        │   Hits │   Atbats │   HRs │   Walks │  
+╞═════════════╪════════╪══════════╪═══════╪═════════╪══
+│ Sarrha      │      3 │        5 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Mineo       │      3 │        5 │     1 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Amia        │      1 │        5 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ T'Pol       │      1 │        5 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Ellen       │      1 │        4 │     1 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Leroy       │      1 │        4 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Saul        │      0 │        4 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Bernardetta │      2 │        4 │     0 │       0 │  
+├─────────────┼────────┼──────────┼───────┼─────────┼──
+│ Eliakim     │      1 │        3 │     0 │       1 │  
+╘═════════════╧════════╧══════════╧═══════╧═════════╧══
+ 
+ 
+Away team:
+╒══════════════╤═══════════╤════════╤══════╤════════╤══
+│ Name         │   innings │   runs │   Ks │   hits │  
+╞══════════════╪═══════════╪════════╪══════╪════════╪══
+│ Away Starter │         5 │      7 │    7 │     15 │  
+├──────────────┼───────────┼────────┼──────┼────────┼──
+│ Relief       │         2 │      1 │    3 │      3 │  
+├──────────────┼───────────┼────────┼──────┼────────┼──
+│ Relief 2     │         2 │      0 │    1 │      0 │  
+╘══════════════╧═══════════╧════════╧══════╧════════╧══
